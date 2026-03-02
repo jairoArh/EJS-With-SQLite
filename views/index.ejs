@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<%-include('./templates/header.ejs')%>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="card-header">
+        <h1><%=title%></h1>
+      </div>
+      <div class="card-body">
+        <%if( data.length > 0){%>
+        <table class="table">
+          <thead>
+            <th>Id</th>
+            <th>Nombre</th>
+          </thead>
+          <tbody>
+            <%
+              data.forEach( s => {%>
+                <tr>
+                  <td><%=s.id%></td>
+                  <td><%=s.name%></td>
+                </tr>
+              <%})%>
+          </tbody>
+        </table>
+      <%}else{%>
+        NO se recibieron Datos
+      <%}%>
+      <a href="/add" class="btn btn-primary">Nuevo Registro</a>
+      </div>
+      <div class="card-foot">
+        @copy Jairo Armando
+      </div>
+    </div>
+  </div>
+ <script src="js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<%-include('./templates/header.ejs')%>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="card-header">
+        <h1><%=title%></h1>
+      </div>
+      <div class="card-body">
+        <form method="post">
+          <label for="id">Id Estudiante</label>
+          <input type="text" name="id" id="id"><br>
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="name">
+          <button type="send">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="js/bootstrap.min.js"></script>
+</body>
+</html>
